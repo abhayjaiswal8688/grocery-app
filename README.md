@@ -63,7 +63,7 @@ graph TD
 
 1. Clone the repository and navigate to the project directory:
    ```bash
-   git clone https://github.com/adityakumarprasad/Delivery_Full_Stack.git
+   git clone https://https://github.com/abhayjaiswal8688/grocery-app
    cd Delivery_Full_Stack
    ```
 
